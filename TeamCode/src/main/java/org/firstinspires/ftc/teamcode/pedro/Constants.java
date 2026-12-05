@@ -2,12 +2,9 @@ package org.firstinspires.ftc.teamcode.pedro;
 
 import com.pedropathing.algorithm.Foresight;
 import com.pedropathing.algorithm.ForesightConfig;
-import com.pedropathing.controllers.Controller;
 import com.pedropathing.follower.Follower;
-import com.pedropathing.revhub.drivetrains.CoaxialPodConfig;
 import com.pedropathing.revhub.drivetrains.Mecanum;
 import com.pedropathing.revhub.drivetrains.MecanumConfig;
-import com.pedropathing.revhub.drivetrains.SwerveConfig;
 import com.pedropathing.revhub.localizers.PinpointConfig;
 import com.pedropathing.revhub.localizers.PinpointLocalizer;
 import com.qualcomm.hardware.gobilda.GoBildaPinpointDriver;
@@ -33,18 +30,6 @@ import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
  * Units: everything is in inches unless a comment says otherwise.
  */
 public class Constants {
-
-    // ---------------------------------------------------------------------
-    // Robot measurements
-    // ---------------------------------------------------------------------
-    // Measure these on the robot in INCHES, from the center of each pod
-    // (not the edge of the chassis).
-    //   dtLength: distance from the front pods to the back pods (front-to-back).
-    //   dtWidth:  distance from the left pods to the right pods (left-to-right).
-    // The pod offsets below are built from these two numbers. Until you measure,
-    // they are 0, which puts every pod at the robot's center.
-    public static double dtLength; // distance front to back, in inches (measure this)
-    public static double dtWidth;  // distance left to right, in inches (measure this)
 
     // ---------------------------------------------------------------------
     // Drivetrain config (Mecanum)
